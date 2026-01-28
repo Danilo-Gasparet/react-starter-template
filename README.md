@@ -67,3 +67,7 @@ cp .env.example .env.local
 ```
 
 Variables prefixed with `VITE_` are exposed to the client via `import.meta.env`.
+
+## Credits
+
+- [Rocket icons created by Freepik - Flaticon](https://www.flaticon.com/free-icons/rocket)
